@@ -1,0 +1,13 @@
+# Install all dependencies
+# pip install -r requirements.txt
+
+fastapi==0.136.1              # Web framework to build APIs
+uvicorn==0.46.0              # ASGI server to run FastAPI app
+SQLAlchemy==2.0.49           # ORM to interact with database using Python objects
+psycopg2-binary==2.9.12      # PostgreSQL driver (connects Python to Postgres DB)
+python-dotenv==1.2.2         # Loads environment variables from .env file
+python-jose==3.5.0           # JWT token creation and verification
+passlib[bcrypt]==1.7.4       # Password hashing library (uses bcrypt internally)
+bcrypt==4.0.1                # Secure hashing algorithm (required for passlib compatibility)
+python-multipart==0.0.27     # Handles form-data (used in /token login API)
+
